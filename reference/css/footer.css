@@ -1,0 +1,14 @@
+footer { padding-top: 58px; background: #17231f; color: white; }
+.footer-content { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 54px; }
+.footer-content .eyebrow { color: #a8d2bb; }
+.footer-content h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
+.footer-content .button { flex: 0 0 auto; background: white; border-color: white; color: #17231f; }
+.footer-content .button:hover { background: #e9f3ee; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 18px; padding-top: 19px; padding-bottom: 19px; border-top: 1px solid rgba(255,255,255,.17); color: #b8c2bc; font-size: .8rem; }
+.footer-bottom div { display: flex; gap: 20px; }
+.footer-bottom a { color: #d9e0dc; font-size: .8rem; }
+@media (max-width: 600px) {
+	footer { padding-top: 42px; }
+	.footer-content { align-items: flex-start; flex-direction: column; padding-bottom: 38px; }
+	.footer-bottom { flex-direction: column; }
+}
